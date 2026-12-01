@@ -259,6 +259,7 @@ h3 { font-size: clamp(1.7rem, 2.6vw, 2.2rem); }
 .place { margin: 0; position: relative; }
 .place .ph { height: 100%; }
 .place-large { grid-column: span 2; grid-row: span 2; }
+.place-wide { grid-column: span 2; }
 .place figcaption {
   position: absolute;
   left: 0; right: 0; bottom: 0;
@@ -270,7 +271,7 @@ h3 { font-size: clamp(1.7rem, 2.6vw, 2.2rem); }
   pointer-events: none;
 }
 @media (max-width: 900px) { .places { grid-template-columns: 1fr 1fr; grid-auto-rows: 200px; } }
-@media (max-width: 560px) { .places { grid-template-columns: 1fr; grid-auto-rows: 240px; } .place-large { grid-column: auto; grid-row: span 1; } }
+@media (max-width: 560px) { .places { grid-template-columns: 1fr; grid-auto-rows: 240px; } .place-large { grid-column: auto; grid-row: span 1; } .place-wide { grid-column: auto; } }
 
 /* Infos pratiques */
 .infos { background: var(--paper-2); }
